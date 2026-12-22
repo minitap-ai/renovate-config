@@ -22,6 +22,7 @@ Renovate resolves `github>minitap-ai/renovate-config` to the `default.json` pres
 - **Schedule** — opens PRs only Tue/Wed/Thu mornings, keeping Mondays and Fridays quiet.
 - **Automerge (low-risk):** patch/pin/digest updates, minor+patch devDependencies, and GitHub Actions updates are automerged once required checks pass.
 - **Major updates** are never automerged and get a `breaking-change-review` label.
+- **`uiautomator2`** is pinned on purpose: updates wait for approval in the Dependency Dashboard and are never automerged.
 - **Security / vulnerability alerts** are prioritized, unscheduled (open immediately), and labeled `security`.
 
 ## Per-repo overrides
