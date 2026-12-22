@@ -45,6 +45,12 @@
       "matchUpdateTypes": ["major"],
       "automerge": false,
       "addLabels": ["breaking-change-review"]
+    },
+    {
+      "description": "Pinned on purpose: 3.8.0 and 3.14.x broke Android connections. Upgrade only after testing on Limrun and hayday",
+      "matchPackageNames": ["uiautomator2"],
+      "dependencyDashboardApproval": true,
+      "automerge": false
     }
   ]
 }
